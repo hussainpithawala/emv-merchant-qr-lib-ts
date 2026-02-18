@@ -1,6 +1,6 @@
 {
   "name": "@hussainpithawala/emv-merchant-qr",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "EMV® QR Code encoder/decoder for Merchant-Presented Mode v1.0 — Bharat QR / NPCI compatible. Zero dependencies.",
   "author": "Hussain Pithawala",
   "license": "MIT",

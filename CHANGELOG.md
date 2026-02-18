@@ -4,7 +4,8 @@ All notable changes will be documented here.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 Versioning: [Semantic Versioning](https://semver.org/)
 
-## [Unreleased]
+## [1.0.1] - 2024-11-01
+Updated release through GitHub Actions.
 
 ## [1.0.0] - 2024-11-01
 
