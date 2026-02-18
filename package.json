@@ -1,0 +1,78 @@
+{
+  "name": "@hussainpithawala/emv-merchant-qr",
+  "version": "1.0.0",
+  "description": "EMV® QR Code encoder/decoder for Merchant-Presented Mode v1.0 — Bharat QR / NPCI compatible. Zero dependencies.",
+  "author": "Hussain Pithawala",
+  "license": "MIT",
+  "homepage": "https://github.com/hussainpithawala/emv-merchant-qr-lib-ts#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hussainpithawala/emv-merchant-qr-lib-ts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hussainpithawala/emv-merchant-qr-lib-ts/issues"
+  },
+  "keywords": [
+    "emv",
+    "qr",
+    "bharat-qr",
+    "npci",
+    "upi",
+    "rupay",
+    "payment",
+    "qrcode",
+    "emvco",
+    "merchant-qr",
+    "india",
+    "fintech"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup --clean",
+    "build:watch": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "jest",
+    "test:unit": "jest --testPathPattern='crc-tlv'",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src test --ext .ts --max-warnings 0",
+    "lint:fix": "eslint src test --ext .ts --fix",
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
+    "format:check": "prettier --check \"src/**/*.ts\" \"test/**/*.ts\"",
+    "clean": "rm -rf dist coverage",
+    "prepublishOnly": "npm run build",
+    "ci": "npm run typecheck && npm run lint && npm run format:check && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@eslint/json": "^1.0.1",
+    "@types/jest": "^29.5.12",
+    "eslint": "^10.0.0",
+    "globals": "^17.3.0",
+    "jest": "^29.7.0",
+    "jiti": "^2.6.1",
+    "prettier": "^3.3.0",
+    "ts-jest": "^29.1.5",
+    "ts-node": "^10.9.2",
+    "tsup": "^8.1.0",
+    "typescript": "^5.4.5",
+    "typescript-eslint": "^8.56.0"
+  }
+}
